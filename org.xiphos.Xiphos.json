@@ -100,6 +100,14 @@
                 "--with-voxin=no",
                 "--without-oss"
             ],
+            "cleanup": [
+                "/bin",
+                "/etc",
+                "/libexec",
+                "/lib/speech-dispatcher",
+                "/share/sounds/speech-dispatcher",
+                "/share/speech-dispatcher"
+            ],
             "sources": [
                 {
                     "type": "archive",
@@ -111,14 +119,6 @@
                         "url-template": "https://github.com/brailcom/speechd/releases/download/$version/speech-dispatcher-$version.tar.gz"
                     }
                 }
-            ],
-            "cleanup": [
-                "/bin",
-                "/etc",
-                "/libexec",
-                "/lib/speech-dispatcher",
-                "/share/sounds/speech-dispatcher",
-                "/share/speech-dispatcher"
             ],
             "modules": [
                 {
@@ -158,6 +158,7 @@
                     "url": "https://github.com/crosswire/xiphos/releases/download/4.5.0/xiphos-4.5.0.tar.xz",
                     "sha256": "bad517f01740cbdb37461a8034bcb7218c8a2e634240985574a953f46b56a490",
                     "x-checker-data": {
+                        "is-main-source": true,
                         "type": "anitya",
                         "project-id": 372425,
                         "url-template": "https://github.com/crosswire/xiphos/releases/download/$version/xiphos-$version.tar.xz"
@@ -165,7 +166,7 @@
                 },
                 {
                     "type": "patch",
-                    "path": "patches/xiphos-fix-appdata-file.patch"
+                    "path": "xiphos-fix-appdata-file.patch"
                 }
             ]
         }
