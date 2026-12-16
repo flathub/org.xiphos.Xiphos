@@ -155,8 +155,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/crosswire/xiphos/releases/download/4.5.0/xiphos-4.5.0.tar.xz",
-                    "sha256": "bad517f01740cbdb37461a8034bcb7218c8a2e634240985574a953f46b56a490",
+                    "url": "https://github.com/crosswire/xiphos/releases/download/4.5.1/xiphos-4.5.1.tar.xz",
+                    "sha256": "8ee9e36cd757565e4f2a4c4081e0aab0babc9d4a4b63128f85eb887d5e63583a",
                     "x-checker-data": {
                         "is-main-source": true,
                         "type": "anitya",
